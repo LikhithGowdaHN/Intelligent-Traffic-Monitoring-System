@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home_css.css') }}">
+    <title>Home - ITMS</title>
+    <style>
+        /* Styling for the logout button in the top-right corner */
+        .logout-btn {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            padding: 10px 20px;
+            background-color: #f44336;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .logout-btn:hover {
+            background-color: #e53935;
+        }
+    </style>
+</head>
+<body>
+    <!-- Logout Button -->
+    <a href="{{ url_for('logout') }}">
+        <button class="logout-btn">Logout</button>
+    </a>
+
+    <form method="post" action="/">
+        <div class="row">
+            <div class="main">
+                <div class="column1">
+                    <h1>Welcome to ITMS</h1>
+                    <h2>Intelligent Traffic Monitoring System</h2>
+                </div>
+                <div class="column2">
+                    <h1>Vehicle Registration Certificate</h1>
+                    <div class="type-1">
+                        <input type="submit" name="RC" value="Search RC" style="font-size: 20px;">
+                    </div>
+                    <h1>Driving License</h1>
+                    <div class="type-2">
+                        <input type="submit" name="DL" value="Search DL" style="font-size: 20px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</body>
+</html>
